@@ -1,4 +1,4 @@
-"""Environment-separated configuration for Earn & Pay."""
+"""Environment-separated configuration for Giggle."""
 
 from __future__ import annotations
 
@@ -35,7 +35,7 @@ def _comma_separated_values(value: str) -> list[str] | None:
 class Config:
     """Base configuration shared across environments."""
 
-    APP_NAME: str = "Earn & Pay"
+    APP_NAME: str = "Giggle"
     LAUNCH_CITY: str = os.getenv("LAUNCH_CITY", "Bengaluru")
     LAUNCH_COUNTRY: str = os.getenv("LAUNCH_COUNTRY", "India")
     DEFAULT_CURRENCY: str = os.getenv("DEFAULT_CURRENCY", "INR")

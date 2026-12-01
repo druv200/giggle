@@ -1,10 +1,10 @@
 {# ==========================================================================
-   EARN & PAY — Reusable Accessible UI Component Macros
+   GIGGLE — Reusable Accessible UI Component Macros
    ========================================================================== #}
 
 {% macro verification_badge(employer) -%}
   {% if employer and employer.is_genuinely_verified -%}
-    <span class="badge badge-verified" title="Employer identity and business address verified by Earn &amp; Pay moderation team">
+    <span class="badge badge-verified" title="Employer identity and business address verified by Giggle moderation team">
       <span aria-hidden="true">✓</span> Verified Employer
     </span>
   {% else -%}
@@ -67,7 +67,7 @@
       Never Pay Money to Get a Job
     </h3>
     <p style="margin: 0; color: var(--color-text-secondary);">
-      Legitimate employers on Earn &amp; Pay pay you for your work—they do not ask for registration fees, uniform deposits, or upfront transfers. If any employer demands money or asks for original identity documents before hiring, report the listing immediately.
+      Legitimate employers on Giggle pay you for your work—they do not ask for registration fees, uniform deposits, or upfront transfers. If any employer demands money or asks for original identity documents before hiring, report the listing immediately.
     </p>
   </aside>
 {%- endmacro %}

@@ -1,4 +1,4 @@
-"""Business logic and atomic transaction services for Earn & Pay."""
+"""Business logic and atomic transaction services for Giggle."""
 
 from app.services.auth_service import (
     authenticate_user,

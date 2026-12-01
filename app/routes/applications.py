@@ -45,7 +45,7 @@ def _parse_interview_datetime(raw_str: str | None) -> datetime | None:
     """Parse an employer-entered India time and store it in UTC.
 
     The form intentionally accepts the browser's ``datetime-local`` value,
-    which has no timezone marker.  Earn & Pay operates in India, so treating
+    which has no timezone marker.  Giggle operates in India, so treating
     that value as UTC would shift every interview by five and a half hours.
     """
     if not raw_str or not raw_str.strip():

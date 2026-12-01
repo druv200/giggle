@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "macros/ui.html" import verification_badge, format_wage, empty_state %}
 
-{% block title %}Employer Operations Workspace — Earn &amp; Pay{% endblock %}
+{% block title %}Employer Operations Workspace — Giggle{% endblock %}
 
 {% block content %}
   <section class="section-block" aria-labelledby="employer-ops-heading">
@@ -48,7 +48,7 @@
               {% if available_worker_count > 0 %}
                 {{ available_worker_count }} {{ 'worker' if available_worker_count == 1 else 'workers' }} available in your area{% if selected_area %} ({{ selected_area }}){% endif %}
               {% else %}
-                No workers are currently available. Check back as more people join Earn &amp; Pay.
+                No workers are currently available. Check back as more people join Giggle.
               {% endif %}
             </h2>
           </div>

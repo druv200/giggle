@@ -1,4 +1,4 @@
-"""Initial Earn & Pay relational schema (11 entities, constraints, and indexes).
+"""Initial Giggle relational schema (11 entities, constraints, and indexes).
 
 Revision ID: 0001_initial_schema
 Revises: None

@@ -1,4 +1,4 @@
-"""Alembic migration environment integrated with the Earn & Pay Flask Application Factory."""
+"""Alembic migration environment integrated with the Giggle Flask Application Factory."""
 
 from __future__ import annotations
 

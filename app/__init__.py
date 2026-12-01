@@ -1,4 +1,4 @@
-"""Flask Application Factory for Earn & Pay."""
+"""Flask Application Factory for Giggle."""
 
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ def create_app(
     config_name: str | None = None,
     config_overrides: dict[str, Any] | None = None,
 ) -> Flask:
-    """Create and configure an instance of the Earn & Pay Flask application."""
+    """Create and configure an instance of the Giggle Flask application."""
     app = Flask(__name__, instance_relative_config=True)
 
     config_cls: type[Config] = get_config(config_name)

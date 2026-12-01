@@ -1,5 +1,5 @@
 /**
- * Earn & Pay — Accessible Progressive Enhancement Script (Phase 4)
+ * Giggle — Accessible Progressive Enhancement Script (Phase 4)
  * Handles mobile navigation toggle, Escape key dismissal, and form loading states.
  */
 (function () {

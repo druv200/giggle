@@ -68,10 +68,10 @@ class TestConfigurationAndUrls:
             "SECRET_KEY": "s" * 64,
             "SQLALCHEMY_DATABASE_URI": "postgresql+psycopg://user:pass@db.example/earn_pay",
             "EMAIL_BACKEND": "resend",
-            "EMAIL_FROM": "Earn & Pay <noreply@example.com>",
+            "EMAIL_FROM": "Giggle <noreply@example.com>",
             "RESEND_API_KEY": "re_test_key",
-            "PUBLIC_BASE_URL": "https://earn-and-pay.example.com",
-            "TRUSTED_HOSTS": ["earn-and-pay.example.com"],
+            "PUBLIC_BASE_URL": "https://giggle.example.com",
+            "TRUSTED_HOSTS": ["giggle.example.com"],
             "TRUST_PROXY_COUNT": 1,
             "RATELIMIT_STORAGE_URI": "redis://localhost:6379/0",
         }
@@ -92,7 +92,7 @@ class TestHealthAndDatabaseConnectivity:
         response = client.get("/", headers={"Accept": "application/json"})
         assert response.status_code == 200
         payload = response.get_json()
-        assert payload["product"] == "Earn & Pay"
+        assert payload["product"] == "Giggle"
         assert payload["tagline"] == "Find Work. Earn Money. Build Your Future."
 
     def test_health_endpoint_returns_200(self, client: FlaskClient) -> None:
@@ -100,7 +100,7 @@ class TestHealthAndDatabaseConnectivity:
         assert response.status_code == 200
         payload = response.get_json()
         assert payload["status"] == "ok"
-        assert payload["service"] == "earn-and-pay"
+        assert payload["service"] == "giggle"
         assert payload["environment"] == "testing"
 
     def test_database_health_endpoint_executes_select_1(self, client: FlaskClient) -> None:

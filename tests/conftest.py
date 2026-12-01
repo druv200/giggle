@@ -1,4 +1,4 @@
-"""Pytest fixtures for Earn & Pay automated test suite."""
+"""Pytest fixtures for Giggle automated test suite."""
 
 from __future__ import annotations
 

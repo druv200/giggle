@@ -18,7 +18,7 @@ def health_check():
         jsonify(
             {
                 "status": "ok",
-                "service": "earn-and-pay",
+                "service": "giggle",
                 "environment": current_app.config.get("ENV_NAME", "unknown"),
                 "timestamp": datetime.now(UTC).isoformat(),
             }

@@ -1,9 +1,9 @@
-# Earn & Pay
+# Giggle
 
 **Local Employment & Temporary-Work Marketplace MVP**  
 *Find Work. Earn Money. Build Your Future.*
 
-Earn & Pay connects people seeking part-time, temporary, and daily-wage work with local employers (shops, restaurants, small businesses, and service providers) through a transparent, accessible, server-rendered web marketplace.
+Giggle connects people seeking part-time, temporary, and daily-wage work with local employers (shops, restaurants, small businesses, and service providers) through a transparent, accessible, server-rendered web marketplace.
 
 ---
 

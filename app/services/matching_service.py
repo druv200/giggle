@@ -1,4 +1,4 @@
-"""Explainable, rule-based job matching engine for Earn & Pay (No black-box AI claims)."""
+"""Explainable, rule-based job matching engine for Giggle (No black-box AI claims)."""
 
 from __future__ import annotations
 

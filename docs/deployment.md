@@ -11,7 +11,7 @@ This repository includes `render.yaml` for a single, free Render web service. It
 
 ## Deploy
 
-1. Change the web-service `name` in `render.yaml` to a globally unique service name (for example, `earn-pay-puras`). This name becomes part of the `onrender.com` address. Then push the repository to GitHub or GitLab.
+1. Change the web-service `name` in `render.yaml` to a globally unique service name (for example, `giggle-puras`). This name becomes part of the `onrender.com` address. Then push the repository to GitHub or GitLab.
 2. In Render, select **New → Blueprint** and select the repository. Render reads `render.yaml` and creates both the free web service and its free Key Value instance.
 3. Before the first deploy, set these secret environment variables in Render:
 
@@ -20,7 +20,7 @@ This repository includes `render.yaml` for a single, free Render web service. It
    | `DATABASE_URL` | The Neon connection URL. |
    | `PUBLIC_BASE_URL` | `https://your-service.onrender.com` (or your HTTPS custom domain). |
    | `TRUSTED_HOSTS` | `your-service.onrender.com` (add custom domains separated by commas). |
-   | `EMAIL_FROM` | A Resend-verified sender, e.g. `Earn & Pay <noreply@yourdomain.com>`. |
+   | `EMAIL_FROM` | A Resend-verified sender, e.g. `Giggle <noreply@yourdomain.com>`. |
    | `RESEND_API_KEY` | Resend API key. |
 
    Render generates `SECRET_KEY` automatically. Do not set the placeholder from `.env.example`. `RATELIMIT_STORAGE_URI` is wired automatically from the Key Value instance; do not add it manually.

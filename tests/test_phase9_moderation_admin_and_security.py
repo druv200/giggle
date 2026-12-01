@@ -342,11 +342,11 @@ class TestAdminRBACVerificationAndGovernance:
         export_resp = client.get("/account/export-data")
         assert export_resp.status_code == 200
         assert export_resp.mimetype == "application/json"
-        assert "attachment; filename=earnandpay_data_export_user_" in export_resp.headers.get(
+        assert "attachment; filename=giggle_data_export_user_" in export_resp.headers.get(
             "Content-Disposition", ""
         )
         payload = export_resp.get_json()
-        assert payload["platform"] == "Earn & Pay"
+        assert payload["platform"] == "Giggle"
         assert payload["account"]["email"] == "export.worker@example.com"
         assert "password" not in str(payload).lower()
 

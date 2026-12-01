@@ -1,4 +1,4 @@
-# Earn & Pay — Design System & UI/UX Specification
+# Giggle — Design System & UI/UX Specification
 
 **Design Direction:** Editorial Local-Work Marketplace  
 **Core Attributes:** Human, Clear, Trustworthy, Dignified, Accessible, Purpose-Built
@@ -7,7 +7,7 @@
 
 ## 1. Visual Philosophy
 
-Earn & Pay rejects generic AI-generated SaaS templates (dark neon gradients, glassmorphism, floating decorative blobs, and repetitive 3-card grids). Instead, it takes inspiration from civic service design and classic editorial print layouts:
+Giggle rejects generic AI-generated SaaS templates (dark neon gradients, glassmorphism, floating decorative blobs, and repetitive 3-card grids). Instead, it takes inspiration from civic service design and classic editorial print layouts:
 - **Warm Ivory (`#F7F4EC`)** paper-like canvas that reduces glare on outdoor mobile screens.
 - **Deep Navy (`#17253D`)** ink-like typography for authority and maximum legibility.
 - **Vibrant Orange (`#F07845`)** tactile action triggers and key wage/opportunity highlights.

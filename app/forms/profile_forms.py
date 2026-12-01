@@ -120,7 +120,7 @@ class WorkerProfileForm(FlaskForm):
         ],
     )
     is_profile_public = BooleanField(
-        "Allow verified and active employers on Earn & Pay to view my worker profile summary"
+        "Allow verified and active employers on Giggle to view my worker profile summary"
     )
     show_phone_to_employers = BooleanField(
         "Show my phone number on my profile to employers (Off by default for privacy)"

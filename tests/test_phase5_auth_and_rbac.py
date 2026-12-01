@@ -29,7 +29,7 @@ class TestRegistrationAndRoleOnboarding:
         get_resp = client.get("/auth/register?role=employer")
         assert get_resp.status_code == 200
         html = get_resp.get_data(as_text=True)
-        assert "Create Your Earn &amp; Pay Account" in html
+        assert "Create Your Giggle Account" in html
 
         # Submitting POST without CSRF token is rejected with 400
         no_csrf_resp = client.post(

@@ -1,4 +1,4 @@
-"""Form validation package for Earn & Pay."""
+"""Form validation package for Giggle."""
 
 from app.forms.auth_forms import (
     ForgotPasswordForm,

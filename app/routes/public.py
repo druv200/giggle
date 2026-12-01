@@ -110,7 +110,7 @@ def index():
         return (
             jsonify(
                 {
-                    "product": current_app.config.get("APP_NAME", "Earn & Pay"),
+                    "product": current_app.config.get("APP_NAME", "Giggle"),
                     "tagline": "Find Work. Earn Money. Build Your Future.",
                     "status": "foundation_ready",
                     "launch_city": current_app.config.get("LAUNCH_CITY", "Bengaluru"),
@@ -134,7 +134,7 @@ def index():
 
 @public_bp.get("/about")
 def about():
-    """Render About Earn & Pay page."""
+    """Render About Giggle page."""
     return render_template("public/about.html")
 
 

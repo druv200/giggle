@@ -1,4 +1,4 @@
-"""Administrative Account Provisioning Service for Earn & Pay."""
+"""Administrative Account Provisioning Service for Giggle."""
 
 from __future__ import annotations
 

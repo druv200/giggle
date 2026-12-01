@@ -120,7 +120,7 @@ class TestLandingPageAndEditorialDesign:
         assert "Find Work. Earn Money. Build Your Future." in html
         assert "Find Local Work" in html
         assert "Hire Workers" in html
-        assert "How Earn &amp; Pay Works" in html
+        assert "How Giggle Works" in html
         assert "Frequently Asked Questions" in html
         assert "Never Pay Money to Get a Job" in html
 
@@ -188,7 +188,7 @@ class TestPublicPolicyAndSupportPages:
         resp = client.get("/about")
         assert resp.status_code == 200
         html = resp.get_data(as_text=True)
-        assert "About Earn &amp; Pay" in html
+        assert "About Giggle" in html
         assert "Upfront Wage &amp; Schedule Transparency" in html
 
     def test_safety_guidelines_page_renders(self, client: FlaskClient) -> None:

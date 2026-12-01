@@ -1,7 +1,7 @@
 [project]
-name = "earn-and-pay"
+name = "giggle"
 version = "0.1.0"
-description = "Earn & Pay — Hyper-local employment and temporary-work marketplace MVP"
+description = "Giggle — Hyper-local employment and temporary-work marketplace MVP"
 readme = "README.md"
 requires-python = ">=3.12"
 

@@ -60,17 +60,17 @@ def _deliver(*, recipient: str, subject: str, text: str, html: str, kind: str) -
 def send_verification_email(user: User, raw_token: str) -> None:
     """Send a one-time email-address confirmation link to a newly registered user."""
     verification_url = _absolute_url(f"/auth/verify-email/{raw_token}")
-    subject = "Verify your Earn & Pay email address"
+    subject = "Verify your Giggle email address"
     text = (
         f"Hello {user.full_name},\n\n"
-        "Confirm your email address to activate your Earn & Pay account:\n"
+        "Confirm your email address to activate your Giggle account:\n"
         f"{verification_url}\n\n"
         "This link expires in 60 minutes. If you did not create this account, ignore this email."
     )
     escaped_name = escape(user.full_name)
     html = (
         f"<p>Hello {escaped_name},</p>"
-        "<p>Confirm your email address to activate your Earn &amp; Pay account.</p>"
+        "<p>Confirm your email address to activate your Giggle account.</p>"
         f'<p><a href="{verification_url}">Verify my email address</a></p>'
         "<p>This link expires in 60 minutes. If you did not create this account, "
         "ignore this email.</p>"
@@ -87,17 +87,17 @@ def send_verification_email(user: User, raw_token: str) -> None:
 def send_password_reset_email(user: User, raw_token: str) -> None:
     """Send a one-time password-reset link without exposing it in logs."""
     reset_url = _absolute_url(f"/auth/reset-password/{raw_token}")
-    subject = "Reset your Earn & Pay password"
+    subject = "Reset your Giggle password"
     text = (
         f"Hello {user.full_name},\n\n"
-        "Use this link to choose a new Earn & Pay password:\n"
+        "Use this link to choose a new Giggle password:\n"
         f"{reset_url}\n\n"
         "This link expires in 30 minutes. If you did not request a reset, ignore this email."
     )
     escaped_name = escape(user.full_name)
     html = (
         f"<p>Hello {escaped_name},</p>"
-        "<p>Use this link to choose a new Earn &amp; Pay password.</p>"
+        "<p>Use this link to choose a new Giggle password.</p>"
         f'<p><a href="{reset_url}">Reset my password</a></p>'
         "<p>This link expires in 30 minutes. If you did not request a reset, ignore this email.</p>"
     )

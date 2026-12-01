@@ -1,4 +1,4 @@
-# Earn & Pay — Product Requirements Document (PRD)
+# Giggle — Product Requirements Document (PRD)
 
 **Document Version:** 1.0 (Phase 1 Baseline)  
 **Product Category:** Hyper-Local Employment & Temporary-Work Marketplace  
@@ -16,7 +16,7 @@ Connect people seeking local work with employers who need reliable workers throu
 Make local employment discovery simpler, more transparent, and more accessible for India's part-time, temporary, and daily-wage workforce and small neighborhood businesses.
 
 ### 1.3 Core Product Integrity Principle
-> **Important:** Earn & Pay must **never** promise guaranteed employment, guaranteed income, or claim that every employer/worker is verified unless a real, documented verification procedure has been completed for that specific account. Furthermore, the MVP must **not** implement an internal wallet or hold customer funds.
+> **Important:** Giggle must **never** promise guaranteed employment, guaranteed income, or claim that every employer/worker is verified unless a real, documented verification procedure has been completed for that specific account. Furthermore, the MVP must **not** implement an internal wallet or hold customer funds.
 
 ---
 
@@ -84,7 +84,7 @@ flowchart TD
 ```mermaid
 sequenceDiagram
     participant U as Worker / Employer
-    participant S as Earn & Pay Server
+    participant S as Giggle Server
     participant M as Moderator / Admin
     participant DB as PostgreSQL (Audit & Reports)
 

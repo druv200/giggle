@@ -1,1 +1,1 @@
-"""Utility helpers package for Earn & Pay."""
+"""Utility helpers package for Giggle."""

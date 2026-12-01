@@ -401,7 +401,7 @@ def export_account_data():
     payload = export_user_personal_data(current_user, ip_address=request.remote_addr)
     response = jsonify(payload)
     response.headers["Content-Disposition"] = (
-        f"attachment; filename=earnandpay_data_export_user_{current_user.id}.json"
+        f"attachment; filename=giggle_data_export_user_{current_user.id}.json"
     )
     return response
 

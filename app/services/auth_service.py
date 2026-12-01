@@ -76,7 +76,7 @@ def register_user_account(
         welcome_notif = Notification(
             user_id=user.id,
             notification_type="system",
-            title="Welcome to Earn & Pay",
+            title="Welcome to Giggle",
             message="Please verify your email address and complete your profile to get started.",
             link_url="/auth/verify-email",
         )
@@ -330,7 +330,7 @@ def reset_password_with_token(
             user_id=user.id,
             notification_type="system",
             title="Your password was updated",
-            message="Your Earn & Pay account password was recently reset.",
+            message="Your Giggle account password was recently reset.",
             link_url="/auth/login",
         )
         audit = AuditEvent.record(

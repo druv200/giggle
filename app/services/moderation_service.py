@@ -157,11 +157,11 @@ def resolve_moderation_report(
             Notification(
                 user_id=owner_user.id,
                 notification_type="moderation",
-                title="Earn & Pay Trust & Safety Warning",
+                title="Giggle Trust & Safety Warning",
                 message=(
                     cleaned_notes
                     or (
-                        "Please review Earn & Pay marketplace safety guidelines. "
+                        "Please review Giggle marketplace safety guidelines. "
                         "Asking workers for fees or posting misleading terms is prohibited."
                     )
                 ),
@@ -232,7 +232,7 @@ def review_employer_verification(
         employer.verified_at = utc_now()
         notif_title = f"Verified Employer Badge Approved: {employer.business_name}"
         notif_msg = (
-            "Your business profile has been verified by Earn & Pay operations. "
+            "Your business profile has been verified by Giggle operations. "
             "Your listings now display the Verified Employer badge."
         )
     else:
@@ -384,7 +384,7 @@ def export_user_personal_data(user: User, ip_address: str | None = None) -> dict
     """Assemble a portable, secret-free JSON export of a user's personal data."""
     payload: dict[str, Any] = {
         "exported_at": utc_now().isoformat(),
-        "platform": "Earn & Pay",
+        "platform": "Giggle",
         "account": {
             "id": user.id,
             "full_name": user.full_name,

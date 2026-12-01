@@ -1,4 +1,4 @@
-# Earn & Pay — Technical Architecture & Database Schema
+# Giggle — Technical Architecture & Database Schema
 
 **Document Version:** 1.0 (Phase 1 Baseline)  
 **Stack:** Python + Flask (Application Factory + Blueprints) + SQLAlchemy + Alembic + PostgreSQL + Jinja2 + HTML5/CSS3/Vanilla JS
@@ -7,7 +7,7 @@
 
 ## 1. Architectural Philosophy
 
-Earn & Pay uses a **modular server-rendered monolith** pattern. By rendering HTML templates on the server via Jinja2 and enhancing interactivity with focused Vanilla JavaScript, the platform avoids the complexity, bundle size, and dual-validation hazards of Single-Page Application (SPA) frameworks while maintaining strict separation of concerns across domain layers:
+Giggle uses a **modular server-rendered monolith** pattern. By rendering HTML templates on the server via Jinja2 and enhancing interactivity with focused Vanilla JavaScript, the platform avoids the complexity, bundle size, and dual-validation hazards of Single-Page Application (SPA) frameworks while maintaining strict separation of concerns across domain layers:
 
 ```mermaid
 flowchart LR

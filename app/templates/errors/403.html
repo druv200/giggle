@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}403 Access Restricted — Earn &amp; Pay{% endblock %}
+{% block title %}403 Access Restricted — Giggle{% endblock %}
 
 {% block content %}
   <section class="section-block">
@@ -19,7 +19,7 @@
             <a href="{{ url_for('profiles.worker_dashboard') }}" class="btn btn-primary">Go to Worker Dashboard</a>
             <a href="{{ url_for('jobs.job_discovery') }}" class="btn btn-secondary">Find Local Jobs</a>
           {% else %}
-            <a href="{{ url_for('public.index') }}" class="btn btn-primary">Return to Earn &amp; Pay Home</a>
+            <a href="{{ url_for('public.index') }}" class="btn btn-primary">Return to Giggle Home</a>
           {% endif %}
           <a href="{{ url_for('public.help_contact') }}" class="btn btn-secondary">Contact Support</a>
         </div>
