@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: earn-and-pay
+    name: giggle
     runtime: python
     plan: free
     region: singapore
